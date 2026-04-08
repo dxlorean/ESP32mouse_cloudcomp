@@ -10,8 +10,7 @@ from dnslib import RR, QTYPE, A
 
 
 # --- CONFIGURATION ---
-MY_IP = "46.101.252.194"  # <--- UPDATE THIS
-GEMINI_KEY = "AIzaSyAm78Irg-tlrrvXBImSR4h65KpGqB69Z8Q" # <--- PASTE KEY HERE
+
 
 # Folder setup
 WEB_DIR = "/var/www/html"
